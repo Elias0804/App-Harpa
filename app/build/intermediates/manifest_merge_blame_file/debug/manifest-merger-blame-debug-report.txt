@@ -1,0 +1,92 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.hinario.bessora"
+4    android:versionCode="30"
+5    android:versionName="2.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="34" />
+9-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml
+10
+11    <permission
+11-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.hinario.bessora.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.hinario.bessora.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:5:5-25:19
+18        android:name="com.hinario.bessora.MainApplication"
+18-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:6:9-40
+19        android:allowBackup="true"
+19-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:10:9-35
+20        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+20-->[androidx.core:core:1.9.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\5a79966684e2500534b13a6aa8d29131\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+21        android:debuggable="true"
+22        android:icon="@mipmap/ic_launcher"
+22-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:8:9-43
+23        android:label="Harpa Bessorah"
+23-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:7:9-39
+24        android:roundIcon="@mipmap/ic_launcher_round"
+24-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:9:9-54
+25        android:theme="@style/AppTheme" >
+25-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:11:9-40
+26        <activity
+26-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:12:9-24:20
+27            android:name="com.hinario.bessora.MainActivity"
+27-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:13:13-41
+28            android:configChanges="keyboard|keyboardHidden|orientation|screenSize"
+28-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:15:13-83
+29            android:exported="true"
+29-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:17:13-36
+30            android:label="Harpa Bessorah"
+30-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:14:13-43
+31            android:launchMode="singleTask"
+31-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:18:13-44
+32            android:theme="@style/Theme.AppCompat.Light.NoActionBar"
+32-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:19:13-69
+33            android:windowSoftInputMode="adjustResize" >
+33-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:16:13-55
+34            <intent-filter>
+34-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:20:13-23:29
+35                <action android:name="android.intent.action.MAIN" />
+35-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:21:17-68
+35-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:21:25-66
+36
+37                <category android:name="android.intent.category.LAUNCHER" />
+37-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:22:17-76
+37-->C:\Users\elias\.vscode\harpa\android\app\src\main\AndroidManifest.xml:22:27-74
+38            </intent-filter>
+39        </activity>
+40
+41        <provider
+41-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+42            android:name="androidx.startup.InitializationProvider"
+42-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+43            android:authorities="com.hinario.bessora.androidx-startup"
+43-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+44            android:exported="false" >
+44-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+45            <meta-data
+45-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+46                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+46-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+47                android:value="androidx.startup" />
+47-->[androidx.emoji2:emoji2:1.2.0] C:\Users\elias\.gradle\caches\8.14.2\transforms\9e10c44d43b01697f3fe8961534bb0a4\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+48            <meta-data
+48-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\elias\.gradle\caches\8.14.2\transforms\d0c042bd7d41f79e0f939ff0b2d22a11\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+49                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+49-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\elias\.gradle\caches\8.14.2\transforms\d0c042bd7d41f79e0f939ff0b2d22a11\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+50                android:value="androidx.startup" />
+50-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\elias\.gradle\caches\8.14.2\transforms\d0c042bd7d41f79e0f939ff0b2d22a11\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+51        </provider>
+52    </application>
+53
+54</manifest>

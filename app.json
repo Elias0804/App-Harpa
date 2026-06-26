@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "harpa",
+    "slug": "harpa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/harpa.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hinario.bessora",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.hinario.harpa.bessora",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/harpa.png",
+        "backgroundColor": "#ffe3d5"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/harpa.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/harpa.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffe3d5"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "af067145-99d4-423f-a9dd-16512a91555b"
+      }
+    }
+  }
+}

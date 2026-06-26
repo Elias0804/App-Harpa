@@ -1,0 +1,33 @@
+apply plugin: "com.android.application"
+apply plugin: "com.facebook.react"
+
+android {
+    namespace "com.hinario.bessora"
+    compileSdkVersion 35
+
+    defaultConfig {
+        applicationId "com.hinario.bessora"
+        minSdkVersion 21
+        targetSdkVersion 35
+        versionCode 31
+        versionName "2.0.0"
+    }
+     
+ext {
+    kotlinVersion = '2.1.21'
+}
+react {
+}
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+}
+
+dependencies {
+    // Expo / React Native gerencia tudo automaticamente
+}
